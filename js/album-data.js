@@ -1,7 +1,7 @@
 // Album text: intro, 17 songs (credits, notes, sources, footnotes) and lyrics.
 // Greek follows the designer's booklet "to homan draft8.pdf"; keep every U+0306 breve as base letter + U+0306.
 // Greek footnotes are numbered per song (el.songs[i].notes); lyric footnotes are in lyricNotes.
-// English follows the translator's Word files: footnotes keep the Word numbering (1–38); {i}…{/i} marks italics;
+// English follows the translator's Word files: footnotes keep the Word numbering (1–41; 22–24 added for song 11 on 14 Dec); {i}…{/i} marks italics;
 // lyricsEn holds the English lyrics, one stanza per Greek stanza.
 window.__ALBUM_DATA__ = {
  "el": {
@@ -629,7 +629,7 @@ window.__ALBUM_DATA__ = {
     "id": "song-11",
     "title": "Να σου γοράσω μηχανήν",
     "credits": [
-     "Στίχοι & Μουσική: Παραδοσιακό",
+     "Στίχοι & Μουσική: Παραδοσιακό· διασκευή Συμεών Μερκούρη",
      "Φωνές: Συμεών Μερκούρης, Στέλιος Παπαμιχαήλ",
      "Λύρα: Στέλιος Παπαμιχαήλ",
      "Λαούτα: Συμεών Μερκούρης"
@@ -637,10 +637,36 @@ window.__ALBUM_DATA__ = {
     "body": [
      {
       "type": "p",
-      "text": "Έναν που τα πιο γνωστά κυπριακά τραούθκια σε ρυθμόν 9/8 που συνοδεύκει προαιρετικά τον πρώτο γυναικείο καρτζ̆ιλαμά. Ηχογράφησεν το, μεταξύ άλλων, ο Γιώργος Σπανός, ψάλτης τζ̆αι ερμηνευτής παραδοσιακών τραουθκιών, στο στούντιο του Κυριάκου Κεραυνού (Keravnophone) στες αρχές της δεκαετίας του ’60. Συνοδεύκει τον η ορχήστρα του Τουρκοκύπριου φκιολάρη Mehmet Ali Vasfi Tatlıyay. Η εισαγωγή τζ̆αι οι μουσικές απαντήσεις ενδιάμεσα των στίχων που εχρησιμοποιήσαμεν είναι παραλλαγές της πρώτης μελωδίας του πρώτου γυναικείου καρτζ̆ιλαμά."
+      "text": "Έναν που τα πιο γνωστά κυπριακά τραούθκια σε ρυθμόν 9/8, που συνοδεύκει προαιρετικά τον πρώτον γυναικείον καρτζ̆ιλαμάν. Ηχογράφησεν το, μεταξύ άλλων, ο Γιώργος Σπανός, ψάλτης τζ̆αι ερμηνευτής παραδοσιακών τραουθκιών, στο στούντιο του Κυριάκου Κεραυνού (Keravnophone), στες αρχές της δεκαετίας του ’60. Συνοδεύκει τον η ορχήστρα του Τουρκοκύπριου φκιολάρη Mehmet Ali Vasfi Tatlıyay. Η εισαγωγή τζ̆αι οι μουσικές απαντήσεις ενδιάμεσα των στίχων που εχρησιμοποιήσαμεν είναι παραλλαγές της πρώτης μελωδίας του πρώτου γυναικείου καρτζ̆ιλαμά."
+     },
+     {
+      "type": "p",
+      "text": "Oι στίχοι που εχρησιμοποιήσαμεν εν’ βασισμένοι σε μιαν που τες πιο γνωστές παραλλαγές τούντου τραουθκιού που εδιέσωσεν ο Αβέρωφ.[^1] Ενδιαφέροντα όμως εν’ τζ̆αι τα ακόλουθα, που κάμνουν μνείαν στες γνωστές ραπτομηχανές της εποχής τζ̆είνης, τύπου Naumann τζ̆αι Singer, που οι μεταγενέστεροι εφτάσαμεν – ως κειμήλια πλέον – στα σπίθκια των γιαγιάδων μας. Το πρώτον ολιγόστιχον κυκλοφορεί αδέσποτον,[^2] ενώ το δεύτερον δίστιχον ανήκει στον ποιητάρην Χαράλαμπον Άζινον:[^3]"
+     },
+     {
+      "type": "verse",
+      "lines": [
+       "Τζ̆’ έννα γοράσω μηχανήν",
+       "του Νάουμαν που την καλήν",
+       "που πά’ ομπρός τζ̆αι πίσω",
+       "τζ̆αι αν μου δώκει θκυο φιλιά",
+       "έναν ποτζ̆εί τζ̆’ έναν ποδά",
+       "έννα της την χαρίσω",
+       "",
+       "Εγόρασεν της μηχανήν του Σίνγκερ να κεντίζει",
+       "να σάσει τζ̆αι την προίκαν της σαν πρέπει, σαν αξίζει"
+      ]
+     },
+     {
+      "type": "source",
+      "text": "Κωσταντίνος Γ. Γιαγκουλλής, Πνευματική Κύπρος, τεύχος 436, «Το χορευτικό τραγούδι “Να σου ’γοράσω μηχανή”» (Χρονιά ΝΔ', Ιανουάριος–Δεκέμβριος 2014)"
      }
     ],
-    "notes": {}
+    "notes": {
+     "1": "Γεώργιος Αβέρωφ, Tα δημοτικά τραγούδια και οι λαϊκοί χοροί της Κύπρου (1989).",
+     "2": "Κωσταντίνος Γ. Γιαγκουλλής, Πενήντα έξι ερωτικά και έξι σατιρικά τραγούδια της δεκαετίας του 1960, αρ. 51 (υπό έκδοση το 2014).",
+     "3": "Χαράλαμπος Μ. Άζινος, Η αυτοκτονία της Ευρυδίκης Αλεξάνδρου, εκ του χωρίου Μαθκιάτου, συμβάν τη 25η Απριλίου 1933 (1933)."
+    }
    },
    {
     "id": "song-12",
@@ -1822,10 +1848,35 @@ window.__ALBUM_DATA__ = {
      {
       "type": "p",
       "text": "One of the best-known Cypriot songs in 9/8 metre, which can optionally accompany the first female kartzilamas[^21] dance. Among others, it was recorded in the early 1960s by Giorgos Spanos, a church chanter and performer of traditional songs, at the studio of Kyriakos Keravnos (Keravnophone). He is accompanied by the ensemble of the Turkish Cypriot violinist Mehmet Ali Vasfi Tatlıyay. The introduction and the melodies in between the verses that we used here are variations on the first melody of the first female kartzilamas dance."
+     },
+     {
+      "type": "p",
+      "text": "The lyrics we used are based on a well-known version of this song, preserved by Georgios Averof.[^22] The following verses are also of interest, however, as they reference the well-known sewing machines of the time, Naumann and Singer, which the later generations came to know as family heirlooms found in our grandmothers’ homes. The first short verse circulates without an identified author[^23], while the second couplet belongs to the folk poet Charalambos Azinos[^24]:"
+     },
+     {
+      "type": "verse",
+      "lines": [
+       "I’ll buy a sewing machine",
+       "a fine Naumann",
+       "that moves forwards and backwards",
+       "and if she gives me two kisses",
+       "one on one cheek and one on the other",
+       "I’ll gift it her",
+       "",
+       "He bought her a Singer sewing machine to sew",
+       "so she can make up her dowry as it should be, as it is deserving"
+      ]
+     },
+     {
+      "type": "source",
+      "text": "Kostantinos Yiangoullis, {i}Pnevmatiki Kypros{/i}, issue 436, “The Dance Song ‘I’ll buy you a sewing machine’” (Year 54, January–December 2014)"
      }
     ],
     "notes": {
-     "21": "See {a song-5-fn2-en}footnote 2{/a}."
+     "21": "See {a song-5-fn2-en}footnote 2{/a}.",
+     "22": "Georgios Averof, {i}Folk Songs and Folk Dancing in Cyprus{/i} (1989).",
+     "23": "Kostantinos Yiangoullis, {i}Fifty-Six Love Songs and Six Satirical Songs from the 1960s{/i}, no. 51 (announced for publication in 2014).",
+     "24": "Charalambos M. Azinos, {i}The suicide of Evridiki Alexandrou, from the village of Mathkiatis, an incident that took place on 25 April 1933{/i} (1933)."
     }
    },
    {
@@ -1875,7 +1926,7 @@ window.__ALBUM_DATA__ = {
      },
      {
       "type": "p",
-      "text": "This may create some confusion regarding the name, since Paralimnitissa Tune is also used to describe a Tune quite similar to the Ishia Tune (Ishia Foni)[^22]. Teukros Anthias writes that the Paralimnitissa Tune it is “the most widespread Cypriot Tune […] One of these variants is known as the Ishia Tune.” In his description of the Liopetritissa Tune however, he distinguishes it from the Paralimnitissa Tune explaining that “although [Liopetritissa] emerged from Liopetri, which borders Paralimni, it has nothing in common with the Paralimnitissa Tune”.[^23]"
+      "text": "This may create some confusion regarding the name, since Paralimnitissa Tune is also used to describe a Tune quite similar to the Ishia Tune (Ishia Foni)[^25]. Teukros Anthias writes that the Paralimnitissa Tune it is “the most widespread Cypriot Tune […] One of these variants is known as the Ishia Tune.” In his description of the Liopetritissa Tune however, he distinguishes it from the Paralimnitissa Tune explaining that “although [Liopetritissa] emerged from Liopetri, which borders Paralimni, it has nothing in common with the Paralimnitissa Tune”.[^26]"
      },
      {
       "type": "p",
@@ -1912,11 +1963,11 @@ window.__ALBUM_DATA__ = {
      },
      {
       "type": "p",
-      "text": "He never went to school but was taught how to read and write at the coffeehouses. He worked at many different jobs, including as a labourer in the farms, shepherd, well digger ({i}lakkotrýpis{/i}) and trader ({i}práchtis{/i}) i.e. bought and sold eggs and birds, or exchanged them for other goods. He also worked as a butcher and prepared roasted goat meat ({i}kléftikon{/i}) for sale. For financial reasons, he also served as a volunteer in both World Wars as a {i}moulláris{/i}—that is, someone responsible for handling mules used for military transport. This was a role taken on by quite a few Cypriots during the World Wars, owing to their familiarity with these animals. As a pioitaris (see fn. 1 for an explanation as to what {i}pioitárides{/i} were), he also published three pamphlets[^24], which he sold to make a living."
+      "text": "He never went to school but was taught how to read and write at the coffeehouses. He worked at many different jobs, including as a labourer in the farms, shepherd, well digger ({i}lakkotrýpis{/i}) and trader ({i}práchtis{/i}) i.e. bought and sold eggs and birds, or exchanged them for other goods. He also worked as a butcher and prepared roasted goat meat ({i}kléftikon{/i}) for sale. For financial reasons, he also served as a volunteer in both World Wars as a {i}moulláris{/i}—that is, someone responsible for handling mules used for military transport. This was a role taken on by quite a few Cypriots during the World Wars, owing to their familiarity with these animals. As a pioitaris (see fn. 1 for an explanation as to what {i}pioitárides{/i} were), he also published three pamphlets[^27], which he sold to make a living."
      },
      {
       "type": "p",
-      "text": "Kouvaros would engage in poetic duels ({i}tsáttisma{/i}) and also sang love couplets. He distinguished himself particularly in poetic duels against another singer.[^25] He took part in the poetry competitions held during the Flood Festival in Varosi and from 1949 onwards he was awarded either first prize or an honourable mention. His main rival, although much younger—born in 1918—was Dimitris Ttakkas, who was also from the same village. Petros told me:"
+      "text": "Kouvaros would engage in poetic duels ({i}tsáttisma{/i}) and also sang love couplets. He distinguished himself particularly in poetic duels against another singer.[^28] He took part in the poetry competitions held during the Flood Festival in Varosi and from 1949 onwards he was awarded either first prize or an honourable mention. His main rival, although much younger—born in 1918—was Dimitris Ttakkas, who was also from the same village. Petros told me:"
      },
      {
       "type": "p",
@@ -2058,7 +2109,7 @@ window.__ALBUM_DATA__ = {
      },
      {
       "type": "p",
-      "text": "He was bred in work. He never went to school. He learnt to read and write from the village priest. He looked after the fields, because there were many flocks in the area. He had a horse and was the tourkópoulos[^26] of Avgorou and for forty years he also chanted in the church. He hunted birds with limesticks ({i}verká{/i}) and also drew on pumpkins. He would carve them with a knife. He did a great deal of fieldwork as a farm labourer during the summer. He didn’t much like working for others, going from one person to another as a hired labourer, so he became a tourkópoulos and did his own work to support his family. We would help him prepare and set up the limesticks to catch birds. Grandfather lived with trapping bee-eaters, robins and turtle doves.",
+      "text": "He was bred in work. He never went to school. He learnt to read and write from the village priest. He looked after the fields, because there were many flocks in the area. He had a horse and was the tourkópoulos[^29] of Avgorou and for forty years he also chanted in the church. He hunted birds with limesticks ({i}verká{/i}) and also drew on pumpkins. He would carve them with a knife. He did a great deal of fieldwork as a farm labourer during the summer. He didn’t much like working for others, going from one person to another as a hired labourer, so he became a tourkópoulos and did his own work to support his family. We would help him prepare and set up the limesticks to catch birds. Grandfather lived with trapping bee-eaters, robins and turtle doves.",
       "q": 1
      },
      {
@@ -2088,7 +2139,7 @@ window.__ALBUM_DATA__ = {
      },
      {
       "type": "p",
-      "text": "Giorgos vividly remembers his grandfather as a glentzés[^27], someone who loved good company, feasts ({i}ziaféthkia{/i}) and festivities. He says:"
+      "text": "Giorgos vividly remembers his grandfather as a glentzés[^30], someone who loved good company, feasts ({i}ziaféthkia{/i}) and festivities. He says:"
      },
      {
       "type": "p",
@@ -2140,12 +2191,12 @@ window.__ALBUM_DATA__ = {
      }
     ],
     "notes": {
-     "22": "It was also recorded in this form by Giorgos Kkiamilos (violin) and Xenis Liontaris (laouto), during Notopoulos’s field recordings in Kyrenia in 1953.",
-     "23": "Teukros Anthias, “Folk Themes: Cypriot folklore: The Cypriot Tunes” New Democrat, 20 November 1949",
-     "24": "The Great European War(c. 1920); The Tragic Accident of the Two Burnt Victims, Eleni and Chrystallou, Daughters of Papa-Pantelis Papacharalambous from the Village of Sotira, Which Took Place on 5 December (1926); Tsattisma Poem (Kouvaros–Peskesis, 1934).",
-     "25": "See {a song-6-fn3-en}footnote 3{/a} for an explanation of how the term “singer” is used here.",
-     "26": "See {a song-6-fn13-en}fn. 13{/a}.",
-     "27": "See {a song-6-fn14-en}fn. 14{/a}."
+     "25": "It was also recorded in this form by Giorgos Kkiamilos (violin) and Xenis Liontaris (laouto), during Notopoulos’s field recordings in Kyrenia in 1953.",
+     "26": "Teukros Anthias, “Folk Themes: Cypriot folklore: The Cypriot Tunes” New Democrat, 20 November 1949",
+     "27": "The Great European War(c. 1920); The Tragic Accident of the Two Burnt Victims, Eleni and Chrystallou, Daughters of Papa-Pantelis Papacharalambous from the Village of Sotira, Which Took Place on 5 December (1926); Tsattisma Poem (Kouvaros–Peskesis, 1934).",
+     "28": "See {a song-6-fn3-en}footnote 3{/a} for an explanation of how the term “singer” is used here.",
+     "29": "See {a song-6-fn13-en}fn. 13{/a}.",
+     "30": "See {a song-6-fn14-en}fn. 14{/a}."
     }
    },
    {
@@ -2225,7 +2276,7 @@ window.__ALBUM_DATA__ = {
      },
      {
       "type": "p",
-      "text": "On Sundays, he would take his lute to the coffeehouse; they would roast meat and have feasts ({i}ziaféthkia{/i}). My father danced a lot too. We would also have gatherings at home. He would play the lute by himself, sing and everyone would have a good time. His brother Pissas sang too - he knew many songs. The old man would sing amanedes and he would also sing the Karpasitou Tune[^28]. Whenever Tziannis was singing, women would go crazy over him. He was a meraklis[^29]. He would go out on his balcony and sing so that his girlfriend would appear - that was the signal.",
+      "text": "On Sundays, he would take his lute to the coffeehouse; they would roast meat and have feasts ({i}ziaféthkia{/i}). My father danced a lot too. We would also have gatherings at home. He would play the lute by himself, sing and everyone would have a good time. His brother Pissas sang too - he knew many songs. The old man would sing amanedes and he would also sing the Karpasitou Tune[^31]. Whenever Tziannis was singing, women would go crazy over him. He was a meraklis[^32]. He would go out on his balcony and sing so that his girlfriend would appear - that was the signal.",
       "q": 1
      },
      {
@@ -2246,8 +2297,8 @@ window.__ALBUM_DATA__ = {
      }
     ],
     "notes": {
-     "28": "Here Antonis means the Komitissa Tune. See the explanatory notes for {a song-7}track 7{/a} as regards the confusion as to the name of this Tune.",
-     "29": "A person with {i}meráki {/i}– someone passionate and wholehearted in what they do."
+     "31": "Here Antonis means the Komitissa Tune. See the explanatory notes for {a song-7}track 7{/a} as regards the confusion as to the name of this Tune.",
+     "32": "A person with {i}meráki {/i}– someone passionate and wholehearted in what they do."
     }
    },
    {
@@ -2259,7 +2310,7 @@ window.__ALBUM_DATA__ = {
     "body": [
      {
       "type": "p",
-      "text": "A narrative song. Long, narrative songs were once an integral part of everyday life in Cyprus. They accompanied various forms of manual labour (for example, work in the fields, harvesting and so on) both to give rhythm to the work at hand and to help pass the time. This particular song was also transcribed as the “Harvest Song”.[^30]"
+      "text": "A narrative song. Long, narrative songs were once an integral part of everyday life in Cyprus. They accompanied various forms of manual labour (for example, work in the fields, harvesting and so on) both to give rhythm to the work at hand and to help pass the time. This particular song was also transcribed as the “Harvest Song”.[^33]"
      },
      {
       "type": "p",
@@ -2284,7 +2335,7 @@ window.__ALBUM_DATA__ = {
      },
      {
       "type": "p",
-      "text": "According to Christakis Papanikolaou, the head of the community of Giolou, as well as the recollections of older members of the community, Hadjinikiforou was particularly well-liked in the community and played a leading role in the various entertainments, feasts and fairs of the village. According to Father Kleopas Stylianou, Hadjinikiforou’s grandson, he was a {i}glentzés{/i}[^31] and would sing at home, out in the countryside when he went out to harvest, at weddings and at fairs ({i}panayírka{/i})."
+      "text": "According to Christakis Papanikolaou, the head of the community of Giolou, as well as the recollections of older members of the community, Hadjinikiforou was particularly well-liked in the community and played a leading role in the various entertainments, feasts and fairs of the village. According to Father Kleopas Stylianou, Hadjinikiforou’s grandson, he was a {i}glentzés{/i}[^34] and would sing at home, out in the countryside when he went out to harvest, at weddings and at fairs ({i}panayírka{/i})."
      },
      {
       "type": "p",
@@ -2308,7 +2359,7 @@ window.__ALBUM_DATA__ = {
      },
      {
       "type": "p",
-      "text": "The performance by Hadjinikiforou and Efthymiou, as recorded by Spyridakis and Karakasis in 1960, is incomplete, as the recording is cut halfway through the song. I completed the lyrics using the versions transcribed by Athanasios Sakellarios[^32] and G. Ch. Papacharalambous[^33], based on the research and notes of Nicoletta Demetriou (see Sources). I found the Spyridakis and Karakasis recording fascinating. Hadjinikiforou and Efthymiou sing as a duet, without instrumental accompaniment. Karafkias sings the fifteen-syllable verse first, maintaining a relatively steady rhythm, the same pauses and the same vocal melody throughout. Hadjiinikiforou repeats the verse, but to a different melody, with a more improvised, long-drawn-out style; he “plays” with the rhythm and uses numerous vocal ornamentations. Two voices - a duet - singing the same verse in repetition, each in a different way, is quite innovative considering what we know about how Cypriot songs were traditionally performed when more than one person sang them. Why Hadjinikiforou performed the way he did is more difficult to determine. Perhaps he wanted his performance to stand out; perhaps he had the ability to do so, in contrast to his musical partner; perhaps this was simply how he had learnt the song. Whatever explanation we might offer, would be speculation. What matters is that neither singer is constrained by the other’s way of performing the verse; instead, they create a lively musical dialogue. It is important to stress, of course, that in this particular case rhythm was not imposed by instruments. This allowed each singer to improvise and perform the melody at his own pace."
+      "text": "The performance by Hadjinikiforou and Efthymiou, as recorded by Spyridakis and Karakasis in 1960, is incomplete, as the recording is cut halfway through the song. I completed the lyrics using the versions transcribed by Athanasios Sakellarios[^35] and G. Ch. Papacharalambous[^36], based on the research and notes of Nicoletta Demetriou (see Sources). I found the Spyridakis and Karakasis recording fascinating. Hadjinikiforou and Efthymiou sing as a duet, without instrumental accompaniment. Karafkias sings the fifteen-syllable verse first, maintaining a relatively steady rhythm, the same pauses and the same vocal melody throughout. Hadjiinikiforou repeats the verse, but to a different melody, with a more improvised, long-drawn-out style; he “plays” with the rhythm and uses numerous vocal ornamentations. Two voices - a duet - singing the same verse in repetition, each in a different way, is quite innovative considering what we know about how Cypriot songs were traditionally performed when more than one person sang them. Why Hadjinikiforou performed the way he did is more difficult to determine. Perhaps he wanted his performance to stand out; perhaps he had the ability to do so, in contrast to his musical partner; perhaps this was simply how he had learnt the song. Whatever explanation we might offer, would be speculation. What matters is that neither singer is constrained by the other’s way of performing the verse; instead, they create a lively musical dialogue. It is important to stress, of course, that in this particular case rhythm was not imposed by instruments. This allowed each singer to improvise and perform the melody at his own pace."
      },
      {
       "type": "source",
@@ -2328,10 +2379,10 @@ window.__ALBUM_DATA__ = {
      }
     ],
     "notes": {
-     "30": "Menelaos N. Christodoulou and K. D. Ioannidis (eds.), {i}Cypriot Folk Songs{/i} (1987).",
-     "31": "See {a song-6-fn14-en}fn. 14{/a}.",
-     "32": "Athanasios Sakellarios, {i}Ta Kypriaka: That Is, the Geography, History and Language of the Island of Cyprus from Ancient Times to the Present Day {/i}(1891)",
-     "33": "G. H. Papacharalambous, {i}Cypriot Customs and Traditions{/i} (1965)"
+     "33": "Menelaos N. Christodoulou and K. D. Ioannidis (eds.), {i}Cypriot Folk Songs{/i} (1987).",
+     "34": "See {a song-6-fn14-en}fn. 14{/a}.",
+     "35": "Athanasios Sakellarios, {i}Ta Kypriaka: That Is, the Geography, History and Language of the Island of Cyprus from Ancient Times to the Present Day {/i}(1891)",
+     "36": "G. H. Papacharalambous, {i}Cypriot Customs and Traditions{/i} (1965)"
     }
    },
    {
@@ -2349,7 +2400,7 @@ window.__ALBUM_DATA__ = {
      },
      {
       "type": "p",
-      "text": "Panayiotou was born in Petridia, Empa, Paphos on 5 February 1932. He attended school until the third grade. He was then taken out of school to help support the family, having lost his father at the age of two. His first work was at the irrigation well ({i}alakáti{/i})[^34] and in the fields. He later went to work for a master craftsman and learnt to make and repair pack saddle ({i}stratoúrka{/i})[^35]. As he told me in a conversation we had:"
+      "text": "Panayiotou was born in Petridia, Empa, Paphos on 5 February 1932. He attended school until the third grade. He was then taken out of school to help support the family, having lost his father at the age of two. His first work was at the irrigation well ({i}alakáti{/i})[^37] and in the fields. He later went to work for a master craftsman and learnt to make and repair pack saddle ({i}stratoúrka{/i})[^38]. As he told me in a conversation we had:"
      },
      {
       "type": "p",
@@ -2380,12 +2431,12 @@ window.__ALBUM_DATA__ = {
      },
      {
       "type": "p",
-      "text": "Every night. A little cognac, singing. I would go to the coffeehouse of Petrithkiotis[^36] the violinist. We had a good time. He would play and I would sing. It was a blessed life. We would all bring something for the feast - one would bring this, another that and we would make some {i}mezé{/i}[^37]. We had everything.",
+      "text": "Every night. A little cognac, singing. I would go to the coffeehouse of Petrithkiotis[^39] the violinist. We had a good time. He would play and I would sing. It was a blessed life. We would all bring something for the feast - one would bring this, another that and we would make some {i}mezé{/i}[^40]. We had everything.",
       "q": 1
      },
      {
       "type": "p",
-      "text": "Among other appearances, in 1973 Panayiotou appeared on RIK’s programme “Music and Dances of Cyprus”, presented by Andreas Stylianou, where he sang the “Pafitissa” with Georgios Averof on the violin and Christodoulos Pipis and Marios Yiasemides on the lute. He also took part as a singer in the OTHAK[^38] production {i}Love and Sorrows (Agápes tzai Kamoí) {/i}(1967), directed by Giorgos Filis."
+      "text": "Among other appearances, in 1973 Panayiotou appeared on RIK’s programme “Music and Dances of Cyprus”, presented by Andreas Stylianou, where he sang the “Pafitissa” with Georgios Averof on the violin and Christodoulos Pipis and Marios Yiasemides on the lute. He also took part as a singer in the OTHAK[^41] production {i}Love and Sorrows (Agápes tzai Kamoí) {/i}(1967), directed by Giorgos Filis."
      },
      {
       "type": "p",
@@ -2408,11 +2459,11 @@ window.__ALBUM_DATA__ = {
      }
     ],
     "notes": {
-     "34": "A water-lifting mechanism used to irrigate orchards. A donkey or mule was generally used to provide the rotational movement that operated the mechanism, which raised water from the well. The animal had to keep moving for the mechanism to work. One of the common jobs for young boys at the time was to watch the animal and make sure it did not stop at the {i}alakáti{/i}.",
-     "35": "The soft, padded, part of a saddle placed on the animal’s back to protect it from the wooden pack saddle.",
-     "36": "Yiannis Petrithkiotis (1913 - ?).",
-     "37": "A selection of small dishes brought and shared among those gathered.",
-     "38": "Organisation for the Development of Theatre in Cyprus, the predecessor of the Cyprus Theatre Organisation (THOC)."
+     "37": "A water-lifting mechanism used to irrigate orchards. A donkey or mule was generally used to provide the rotational movement that operated the mechanism, which raised water from the well. The animal had to keep moving for the mechanism to work. One of the common jobs for young boys at the time was to watch the animal and make sure it did not stop at the {i}alakáti{/i}.",
+     "38": "The soft, padded, part of a saddle placed on the animal’s back to protect it from the wooden pack saddle.",
+     "39": "Yiannis Petrithkiotis (1913 - ?).",
+     "40": "A selection of small dishes brought and shared among those gathered.",
+     "41": "Organisation for the Development of Theatre in Cyprus, the predecessor of the Cyprus Theatre Organisation (THOC)."
     }
    },
    {
@@ -2997,9 +3048,7 @@ window.__ALBUM_DATA__ = {
    [
     "Να μεν ιρκάζεται καμιάν",
     "μέσα σε τούντην γειτονιάν",
-    "μήτε κλωστήν με μπάκαρην[^1]"
-   ],
-   [
+    "μήτε κλωστήν με μπάκαρην[^1]",
     "ούτε Τουρκούν ούτε Ρωμιάν",
     "ούτε μιτσ̆ιάν μα ούτε νιαν",
     "ούτε τζ̆αι την κοτζ̆άκαρην"
@@ -3830,9 +3879,7 @@ window.__ALBUM_DATA__ = {
    [
     "She won’t be needing anyone",
     "in the whole neighbourhood",
-    "not a single thread, not even a bobbin"
-   ],
-   [
+    "not a single thread, not even a bobbin",
     "neither Turk nor Greek",
     "neither young girl nor maiden",
     "nor even the old seamstress"

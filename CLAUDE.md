@@ -30,7 +30,7 @@ Keep the text verbatim. It is in Cypriot dialect; spellings that look like typos
 - `js/album-data.js`: all song text as `window.__ALBUM_DATA__`:
   - `meta[i]`: `{id: 'song-N', n, title_el, title_en}` for the index and pager.
   - `el.songs[i]` / `en.songs[i]`: `{id, title, credits[], body[], notes{}}`. `body` items are `{type:'p'|'heading'|'source', text}` or `{type:'verse', lines[]}`. Sources sit in the body where they appear (the reader groups consecutive ones under a "Πηγές/Sources" label).
-  - Footnotes: markers `[^N]` in the text, notes in that song's `notes`. **Greek** footnotes are numbered per song, as in the booklet. **English** footnotes keep the translation's own numbering (1–38 across the album), because the English text refers to them by number ("See fn. 10").
+  - Footnotes: markers `[^N]` in the text, notes in that song's `notes`. **Greek** footnotes are numbered per song, as in the booklet. **English** footnotes keep the translation's own numbering (1–41 across the album; 22–24 are song 11’s Naumann/Singer paragraph, added 14 Dec, which moved the later songs’ notes up by 3), because the English text refers to them by number ("See fn. 10").
   - English text marks italics as `{i}…{/i}`; `songs.js` turns them into `<em>`. The Greek has none.
   - Cross-references `{a song-N}Title{/a}` (or `{a song-6-pittatzis}` for a sub-section) replace the booklet's page numbers (owner's feedback, 13 Nov); headings with an `anchor` get the id `song-N-anchor` (`-en` in English).
   - `q: 1` on a body paragraph marks an interview passage, inset on both sides as in the booklet; `q: 2` is dialogue inside one (song 6, Ξενής Πάτσαλος). Mapped from the PDF's inset paragraphs; the English was mapped by hand.
@@ -81,6 +81,8 @@ History of attempts:
 8. **Feedback part 4** (15 Nov 2026, Claude Code, from "Re: comments: to homan" of 14 Nov): Margarita "right" in photo 23, no line-final commas in lyrics, Greek lyric notes hidden in English, song 4's last couplet one stanza, footnote cross-references linked (`{a song-6-fn13-en}`). The translator's "See fn. 10" / "fn. 11" pointed at the tourkópoulos and glentzés notes, which are 13 and 14 on the site, so the text now says 13 and 14; the Greek "(σ. 40)" in song 12's note 5 was dropped; only "υποσημείωση 1" is linked, not the song title (owner, 16 Nov).
 
 9. **Feedback part 5** (25 Nov 2026, Claude Code, from "Re: comments: to homan" of 25 Nov): Andreas Siantanis added to the thanks (Greek "τον Αντρέαν Σιαντάνη," with the list's article), ordinals raised in all text, song 6's note rewritten in both languages (the RIK recording, the Cypriot Music Archive; English title "Syrtos from Paphos"; the Greek mention of «Η Λενού» is linked to song 8), ornaments for songs 5 and 7.
+
+10. **Feedback parts 7–8** (14 Dec 2026, Claude Code, from "Re: comments: to homan" of 14 Dec): song 11 (Να σου γοράσω μηχανήν) got the extra paragraph on the Naumann/Singer verses, the two verses, the source and three footnotes from the artist's `Nα σου γοράσω μηχανή_edited.docx` and `…_ΑΓΓΛΙΚΑ.docx` (not in the repo); the Greek credit and first paragraph were aligned to that file too ("διασκευή Συμεών Μερκούρη", "9/8, που", "τον πρώτον γυναικείον καρτζ̆ιλαμάν"). The last two lyric stanzas of song 11 are one stanza. Ευχαριστίες: «τον Χαράλαμπον Παντελή» (the surname is a genitive and does not decline; Nicoletta).
 
 ## Conversation history addendum
 
